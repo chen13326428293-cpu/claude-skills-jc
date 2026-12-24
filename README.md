@@ -10,3 +10,4 @@ Jack 的 Claude 技能沉淀仓库（公开）。
 - skills/repo-safety-audit/ — 第三方仓库安全审计
 - skills/wechat-article-layout/ — 公众号图文排版（穿插配图/风格多元/手机预览）
 - skills/multi-platform-daily-ops/ — 多平台日更（防重复/风险熔断/日报）
+- skills/agent-hq-video/ — Agent总部模拟经营办公室+派活短视频制作（10个AI员工）
